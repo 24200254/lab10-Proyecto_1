@@ -56,7 +56,7 @@ public class MascotaDAO {
         DbBean con = new DbBean();
         String sql;
         try{
-            sql = "update mascota set = '"+ masc.getDescMascota() +"' ";
+            sql = "update mascota set descMascota = '"+ masc.getDescMascota() +"' ";
             sql = sql + " where id_mascota = "+ masc.getId_Mascota() +"";
             con.ejecutaSQL(sql);
         }catch(java.sql.SQLException e){
